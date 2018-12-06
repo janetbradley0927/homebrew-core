@@ -1,9 +1,8 @@
 class Php < Formula
   desc "General-purpose scripting language"
   homepage "https://secure.php.net/"
-  url "https://php.net/get/php-7.2.12.tar.xz/from/this/mirror"
-  sha256 "989c04cc879ee71a5e1131db867f3c5102f1f7565f805e2bb8bde33f93147fe1"
-  revision 2
+  url "https://php.net/get/php-7.3.0.tar.xz/from/this/mirror"
+  sha256 "7d195cad55af8b288c3919c67023a14ff870a73e3acc2165a6d17a4850a560b5"
 
   bottle do
     sha256 "d5f1cbc8d4fdb1e6904c086ad046a7a705b3ed5ff90875a83cef58d85acd5c33" => :mojave
