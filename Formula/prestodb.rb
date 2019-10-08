@@ -8,6 +8,8 @@ class Prestodb < Formula
 
   depends_on :java => "1.8+"
 
+  conflicts_with "prestosql", :because => "both install `presto` and `presto-server` binaries"
+
   resource "presto-cli" do
     url "https://search.maven.org/remotecontent?filepath=com/facebook/presto/presto-cli/0.227/presto-cli-0.227-executable.jar"
     sha256 "e7b889a84cbad4dc7fc2f920e37d831cffcbb6bfd67c2f0878d6a5f6cfee02dc"
