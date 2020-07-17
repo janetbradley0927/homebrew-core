@@ -8,6 +8,8 @@ class Lunchy < Formula
 
   uses_from_macos "ruby"
 
+  conflicts_with "lunchy-go", :because => "both install a `lunchy` binary"
+
   def install
     ENV["GEM_HOME"] = libexec
     system "gem", "build", "lunchy.gemspec"
